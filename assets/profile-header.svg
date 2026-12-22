@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248" viewBox="0 0 1000 248" role="img" aria-labelledby="title desc">
-<title id="title">Akash Saraswat — Cybersecurity and threat research</title>
-<desc id="desc">Security operations, digital forensics, incident response and threat intelligence.</desc>
+<title id="title">Akash Saraswat — SOC, Threat Intelligence and GRC</title>
+<desc id="desc">Security operations, threat intelligence, incident response, and GRC fundamentals.</desc>
 <rect x="1" y="1" width="998" height="246" rx="12" fill="#0d1117" stroke="#30363d"/>
 <path d="M1 42H999" stroke="#30363d"/>
 <circle cx="22" cy="22" r="4.5" fill="#f87171"/><circle cx="38" cy="22" r="4.5" fill="#fb923c"/><circle cx="54" cy="22" r="4.5" fill="#4ade80"/>
@@ -10,8 +10,8 @@
 </g>
 <g font-family="Arial,Helvetica,sans-serif">
 <text x="34" y="110" fill="#f0f6fc" font-size="48" font-weight="700" letter-spacing="-1.5">Akash Saraswat</text>
-<text x="37" y="146" fill="#c9d1d9" font-size="20">Cybersecurity · Threat Research · DFIR</text>
-<text x="37" y="181" fill="#8b949e" font-size="15">Evidence-driven investigation and defensive security engineering.</text>
+<text x="37" y="146" fill="#c9d1d9" font-size="20">SOC · Threat Intelligence · Incident Response · GRC</text>
+<text x="37" y="181" fill="#8b949e" font-size="15">CEH v13 | Published threat researcher | B.Tech CSE 2027</text>
 </g>
 <g fill="none" stroke-width="1.5">
 <path d="M800 70V198M744 134H856" stroke="#30363d"/>
