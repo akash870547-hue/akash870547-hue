@@ -14,11 +14,11 @@
 
 ## About me
 
-I'm **Akash Saraswat**, a CEH v13-certified final-year B.Tech CSE student (2027) and published threat researcher. My focus is security operations, threat intelligence, incident response and digital forensics.
+I'm **Akash Saraswat**, a CEH v13-certified cybersecurity practitioner and published threat researcher. My focus is security operations, threat intelligence, incident response and digital forensics.
 
 I investigate suspicious activity, work with security telemetry, document evidence and build tools to support defensive analyst workflows. I'm also developing foundational GRC and data privacy skills through practical documentation exercises.
 
-**Open to work:** SOC Analyst L1, Cybersecurity Analyst, Threat Intelligence, Incident Response and GRC / Data Privacy. Immediate internships; full-time from May 2027. Delhi NCR / remote.
+**Open to work:** SOC Analyst L1, Cybersecurity Analyst, Threat Intelligence, Incident Response and GRC / Data Privacy. Open to internships and entry-level opportunities in Delhi NCR / remote.
 
 ---
 
