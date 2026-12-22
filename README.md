@@ -1,35 +1,24 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/field-notes/hero-light.svg">
+    <img src="assets/field-notes/hero-dark.svg" alt="Akash Saraswat — defensive security field notes" width="100%">
+  </picture>
+</p>
 
-<img src="./assets/profile-header.svg" alt="Akash Saraswat — SOC, Threat Intelligence, Incident Response and GRC" width="100%">
-
-### `Security Operations` · `Threat Intelligence` · `DFIR` · `GRC`
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1400&color=4ADE80&center=true&vCenter=true&width=650&lines=Evidence-driven+security+operations;Threat+research+and+incident+investigation;Building+human-in-the-loop+SOC+automation;Exploring+GRC+and+data+privacy)](https://akash870547-hue.github.io/Portfolio/)
-
-[![CEH v13](https://img.shields.io/badge/CEH-v13-DC2626?style=flat-square)](https://akash870547-hue.github.io/Portfolio/#certifications)
-[![CBTP](https://img.shields.io/badge/CBTP-Merit%2097%25-16A34A?style=flat-square)](https://akash870547-hue.github.io/Portfolio/#certifications)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%201%25-F43F5E?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/AkashSaraswat)
-![Open to work](https://img.shields.io/badge/Open%20to%20work-2027%20Graduate-238636?style=flat-square)
-
-[Portfolio](https://akash870547-hue.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/akash-saraswat-a81a63295/) · [TryHackMe](https://tryhackme.com/p/AkashSaraswat) · [Research](https://doi.org/10.54060/a2zjournals.jieee.224)
-
-</div>
-
----
+<p align="center">
+  <a href="https://akash870547-hue.github.io/Portfolio/">portfolio</a> ·
+  <a href="https://www.linkedin.com/in/akash-saraswat-a81a63295/">linkedin</a> ·
+  <a href="https://tryhackme.com/p/AkashSaraswat">tryhackme</a> ·
+  <a href="mailto:akash870547@gmail.com">email</a>
+</p>
 
 ## About me
 
-<img align="right" width="360" src="https://github-readme-stats.vercel.app/api?username=akash870547-hue&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=4ADE80&amp;icon_color=FB923C&amp;text_color=C9D1D9" alt="GitHub activity statistics">
+I'm **Akash Saraswat**, a CEH v13-certified final-year B.Tech CSE student (2027) and published threat researcher. My focus is security operations, threat intelligence, incident response and digital forensics.
 
-I'm a CEH v13-certified, final-year **B.Tech Computer Science student (2027)** and published threat researcher focused on security operations, threat intelligence, incident response and digital forensics.
+I investigate suspicious activity, work with security telemetry, document evidence and build tools to support defensive analyst workflows. I'm also developing foundational GRC and data privacy skills through practical documentation exercises.
 
-My work combines OSINT investigations, hands-on defensive labs and Python automation. I am also developing foundational skills in **GRC and data privacy**, with practical documentation exercises around DPDP readiness.
-
-**Open to:** SOC Analyst L1, Cybersecurity Analyst, Threat Intelligence, Incident Response and GRC / Data Privacy opportunities.
-
-**Availability:** Immediate internships · Full-time from May 2027 · Delhi NCR / Remote.
-
-<br clear="right"/>
+**Open to work:** SOC Analyst L1, Cybersecurity Analyst, Threat Intelligence, Incident Response and GRC / Data Privacy. Immediate internships; full-time from May 2027. Delhi NCR / remote.
 
 ---
 
@@ -71,81 +60,62 @@ mindmap
 
 ---
 
-## Selected projects
+## The security workbench
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Area | Tools and concepts |
+| :-- | :-- |
+| Detection & SOC | Splunk · Wazuh · Microsoft Sentinel · Sigma · Windows Event Logs · EDR/XDR |
+| Threat intelligence & DFIR | OSINT · IOC validation · Wireshark · VirusTotal · MITRE ATT&CK · evidence preservation |
+| Engineering | Python · FastAPI · Docker · Linux · Git · GitHub Actions |
+| Networking | TCP/IP · DNS · HTTP/HTTPS · pfSense · Active Directory |
+| GRC & privacy | DPDP Act 2023 · risk identification · gap assessment · data inventories · evidence documentation |
+
+This is a map of my hands-on practice and learning, not a claim of mastery in every tool.
+
+---
+
+## Selected projects
 
 ### [Multi-Agent SOC Automation](https://github.com/akash870547-hue/multi-agent-soc-automation)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<p align="center"><img src="assets/field-notes/soc.svg" alt="Multi-Agent SOC Automation conceptual workflow" width="100%"></p>
 
 Research prototype with five specialized agents for alert triage, intelligence enrichment, investigation, response and reporting, with human approval for response decisions.
 
 [Research paper](https://doi.org/10.54060/a2zjournals.jieee.224)
 
-</td>
-<td width="50%" valign="top">
-
 ### [Digital Forensics & Incident Response](https://github.com/akash870547-hue/Digital-Forensics-Incident-Response)
 
-![DFIR](https://img.shields.io/badge/DFIR-21262D?style=flat-square)
-![MITRE ATT%26CK](https://img.shields.io/badge/MITRE-ATT%26CK-DC2626?style=flat-square)
+<p align="center"><img src="assets/field-notes/dfir.svg" alt="Digital Forensics &amp; Incident Response conceptual workflow" width="100%"></p>
 
 Synthetic investigation casefiles focused on evidence analysis, timeline reconstruction, IOC validation and incident reporting.
 
 [Casefile index](./CASEFILES.md)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [SOC Notes](https://github.com/akash870547-hue/SOC-Notes)
 
-![SIEM](https://img.shields.io/badge/SIEM-238636?style=flat-square)
-![Detection](https://img.shields.io/badge/Detection-1F6FEB?style=flat-square)
+<p align="center"><img src="assets/field-notes/notes.svg" alt="SOC Notes conceptual workflow" width="100%"></p>
 
 Defensive security learning notes, analyst workflows, log analysis and detection concepts.
 
-</td>
-<td width="50%" valign="top">
-
 ### [GRC & Data Privacy Work Samples](https://github.com/akash870547-hue/Portfolio/tree/HEAD/grc-poc)
 
-![GRC](https://img.shields.io/badge/GRC-238636?style=flat-square)
-![DPDP](https://img.shields.io/badge/DPDP-1F6FEB?style=flat-square)
+<p align="center"><img src="assets/field-notes/grc.svg" alt="GRC &amp; Data Privacy Work Samples conceptual workflow" width="100%"></p>
 
 Illustrative risk register, data inventory, DPDP gap assessment and privacy incident response documents. Practice samples, not a real client audit.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [AI DevSecOps Cloud Security](https://github.com/akash870547-hue/ai-devsecops-cloud-security)
 
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<p align="center"><img src="assets/field-notes/devsecops.svg" alt="AI DevSecOps Cloud Security conceptual workflow" width="100%"></p>
 
 Academic project exploring secure CI/CD, cloud infrastructure and security monitoring.
 
-</td>
-<td width="50%" valign="top">
-
 ### [CyberSecPy Toolkit](https://github.com/akash870547-hue/cybersecurity-python-scripts)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Automation](https://img.shields.io/badge/Security_Automation-238636?style=flat-square)
+<p align="center"><img src="assets/field-notes/python.svg" alt="CyberSecPy Toolkit conceptual workflow" width="100%"></p>
 
 Python utilities for security analysis, networking and routine analyst tasks.
 
-</td>
-</tr>
-</table>
 
 [All public repositories](https://github.com/akash870547-hue?tab=repositories) · [Portfolio](https://akash870547-hue.github.io/Portfolio/)
 
@@ -178,57 +148,6 @@ Training completions: AI Security, DevSecOps, CompTIA PenTest+ learning path (no
 
 ---
 
-## Technical stack
-
-<details open>
-<summary><b>Security operations & detection</b></summary>
-<br>
-
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![Wazuh](https://img.shields.io/badge/Wazuh-1F6FEB?style=flat-square)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square)
-![Sigma](https://img.shields.io/badge/Sigma-238636?style=flat-square)
-
-SIEM · Windows Event Logs · EDR/XDR · Alert triage · Event correlation · Phishing analysis
-
-</details>
-
-<details>
-<summary><b>Threat intelligence & forensics</b></summary>
-<br>
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=flat-square&logo=virustotal&logoColor=white)
-![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-DC2626?style=flat-square)
-
-OSINT · IOC validation · PCAP analysis · Evidence preservation · Incident investigation
-
-</details>
-
-<details>
-<summary><b>Systems, networking & automation</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-TCP/IP · DNS · HTTP/HTTPS · pfSense · Active Directory · GitHub Actions
-
-</details>
-
-<details>
-<summary><b>GRC & data privacy fundamentals</b></summary>
-<br>
-
-DPDP Act 2023 · Risk identification · Gap assessment · Data inventories · Consent management · Evidence documentation
-
-</details>
-
----
-
 ## GitHub activity
 
 <div align="center">
@@ -244,13 +163,10 @@ DPDP Act 2023 · Risk identification · Gap assessment · Data inventories · Co
 
 ## Connect
 
-<div align="center">
+<p align="center">
+  <a href="https://akash870547-hue.github.io/Portfolio/"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/akash-saraswat-a81a63295/">LinkedIn</a> ·
+  <a href="mailto:akash870547@gmail.com">Email</a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=googlechrome&logoColor=white)](https://akash870547-hue.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/akash-saraswat-a81a63295/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-21262D?style=for-the-badge&logo=tryhackme&logoColor=FB7185)](https://tryhackme.com/p/AkashSaraswat)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akash870547@gmail.com)
-
-**Verify before claiming. Preserve evidence. Test within scope.**
-
-</div>
+<p align="center"><em>Verify before claiming. Preserve evidence. Test within scope.</em></p>
